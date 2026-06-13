@@ -1,0 +1,8 @@
+{
+  "name": "Daily Motivation",
+  "description": "Start every day with inspiration and positivity through dynamic motivational quotes, daily affirmations, categorized productivity tips, goal tracking, and beautiful visual layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
